@@ -16,7 +16,7 @@
   "main": "js/init.js",
   "license": "LGPL-3.0-or-later",
   "dependencies": {
-    "jasmine": "^3.6.3",
+    "jasmine": "^6.0.0",
     "qcobjects": "latest"
   }
 }
